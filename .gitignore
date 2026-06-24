@@ -1,0 +1,9 @@
+# local env files
+.env
+.env.*
+# Python venvs
+backend/.venv
+frontend/venv
+# editor / OS files
+.vscode/
+.DS_Store
